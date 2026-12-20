@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.envnano
+nano .env/
+myenv/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.streamlit/secrets.toml
