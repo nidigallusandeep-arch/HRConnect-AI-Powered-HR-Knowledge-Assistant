@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HRConnect – AI-Powered HR Knowledge Assistant
 
 A Streamlit demo RAG chatbot over 17 fictional HR policy documents.
@@ -24,3 +25,7 @@ Choose a supported Groq model for your account if the default is unavailable.
 
 ## Limitations
 Visual chat history is stored per browser session, but each question is retrieved independently. This is basic similarity RAG, not hybrid search or conversational context rewriting. Listed sources are retrieved documents, not independently verified citations. No authentication, real HR transactions or production access controls are implemented. Use only fictional demo data in this public prototype. Python syntax and ZIP contents were checked; the complete live app was not executed with the external model or API key.
+=======
+# HRConnect-AI-Powered-HR-Knowledge-Assistant
+AI-powered employee HR policy assistant using Retrieval-Augmented Generation.
+>>>>>>> 44c582f5fa944e0a93f23f5139e2c5c9df44b713
